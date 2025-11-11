@@ -29,7 +29,7 @@ public class Server {
                 
                 PrintWriter pout = new PrintWriter(client.getOutputStream(), true);
                 
-                pout.println("¡Hola cliente! Conexión exitosa con el servidor Java 😎");
+                pout.println(new java.util.Date().toString());
                 
                 client.close();
             }
